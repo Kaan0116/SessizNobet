@@ -7,7 +7,7 @@ window.SITE_CONFIG = {
   name: "Sessiz Nöbet",
 
   // Ana slogan (giriş bölümündeki büyük başlık)
-  slogan: "Hiçbir şey takmadan, internet olmadan, hep yanında.",
+  slogan: "Her zaman yanınızda.",
 
   // Tanıtım videosu: YouTube "embed" adresi, örneğin
   // "https://www.youtube.com/embed/VIDEO_KODU"

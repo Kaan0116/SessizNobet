@@ -1,11 +1,11 @@
 :root {
-  --primary: #C8643F;      /* kiremit */
-  --primary-dark: #A94F2F;
-  --cream: #FFF8F0;
+  --primary: #BB5A28;      /* kiremit */
+  --primary-dark: #9A4720;
+  --cream: #FEF6EA;
   --sand: #F6E7D7;
-  --text: #3B2A22;         /* koyu kahve */
+  --text: #4A2E20;         /* koyu kahve */
   --muted: #7A6558;
-  --sage: #7E9C83;         /* adaçayı */
+  --sage: #6C724E;         /* adaçayı */
   --white: #FFFFFF;
   --radius: 18px;
   --shadow: 0 10px 30px rgba(59, 42, 34, 0.08);
@@ -61,7 +61,7 @@ a { color: inherit; }
 }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; padding: .9rem 0; }
 .logo { display: flex; align-items: center; gap: .55rem; font-weight: 800; font-size: 1.2rem; text-decoration: none; }
-.logo__mark { width: 34px; height: 34px; color: var(--primary); display: inline-flex; }
+.logo__mark { width: 42px; height: 42px; display: block; }
 .nav__links { display: flex; align-items: center; gap: 1.6rem; }
 .nav__links a:not(.btn) { text-decoration: none; color: var(--muted); font-weight: 600; }
 .nav__links a:not(.btn):hover { color: var(--primary); }
@@ -239,3 +239,8 @@ a { color: inherit; }
 .note strong { color: var(--text); }
 @media (max-width: 1000px) { .steps--4 { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .steps--4 { grid-template-columns: 1fr; } }
+
+/* Logo ve slogan */
+.hero h1 { color: var(--text); }
+.hero__sub { font-size: 1.35rem; font-weight: 700; color: var(--sage); margin: -.2em 0 1em; }
+.notif--ok { background: #EEF0E6; }

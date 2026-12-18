@@ -127,15 +127,24 @@ acınası gösteren görseller.
 
 | Rol             | Renk         | Kod       |
 |-----------------|--------------|-----------|
-| Ana renk        | Kiremit      | `#C8643F` |
-| Arka plan       | Krem         | `#FFF8F0` |
+| Ana renk        | Kiremit      | `#BB5A28` |
+| Arka plan       | Krem         | `#FEF6EA` |
 | İkincil arka plan | Kum        | `#F6E7D7` |
-| Yazı            | Koyu kahve   | `#3B2A22` |
-| Sakinlik vurgusu | Adaçayı yeşili | `#7E9C83` |
+| Yazı            | Koyu kahve   | `#4A2E20` |
+| Sakinlik vurgusu | Zeytin yeşili | `#6C724E` |
 
 **Cihazın durum renkleri** (ürünün işlevsel dili, logo ve arayüzde tutarlı kullanılmalı):
 yeşil = normal, sarı = soru, kırmızı = alarm, mavi = yardım yolda.
 
 ## 10. Slogan
 
-_(Proje sahibi tarafından eklenecek.)_
+**"Her zaman yanınızda."**
+
+## 11. Logo (seçilen)
+
+İsim **Sessiz Nöbet** olarak kaldı. Logo: kiremit renkli bir ev, onu alttan tutan zeytin yeşili
+bir el ve evi saran turuncu bir yay. Dosyalar: `assets/logo.png` (tam logo, şeffaf),
+`assets/logo-mark.png` (yalnızca simge), `assets/favicon.png` (sekme ikonu).
+
+Logodan ölçülen renkler: kiremit `#BB5A28`, koyu kahve yazı `#533222`, zeytin yeşili
+`#6C724E` / `#474834`, krem arka plan `#FEF3E1`. Site paleti bu tonlara uyarlandı.

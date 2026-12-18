@@ -245,3 +245,17 @@ a { color: inherit; }
 .hero__sub { font-size: 1.35rem; font-weight: 700; color: var(--sage); margin: -.2em 0 1em; }
 .notif--ok { background: #EEF0E6; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* Sorun: mevcut çözümlerle karşılaştırma */
+.compare-label { margin-top: 2.5rem; margin-bottom: -1rem; text-align: center; font-weight: 700; color: var(--text); }
+.compare { display: flex; flex-direction: column; gap: .2rem; }
+.compare__tag {
+  align-self: flex-start; font-size: .78rem; font-weight: 700; color: var(--muted);
+  background: var(--sand); border-radius: 999px; padding: .2em .8em; margin-bottom: .6rem;
+}
+.compare h3 { text-decoration: line-through; text-decoration-color: rgba(187, 90, 40, .45); text-decoration-thickness: 2px; }
+.compare__ours {
+  margin-top: 1rem !important; padding-top: .9rem; border-top: 1px dashed rgba(74, 46, 32, .2);
+  color: var(--text) !important;
+}
+.compare__ours strong { color: var(--sage); }

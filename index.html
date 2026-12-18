@@ -34,6 +34,8 @@
 
     <!-- 1. GİRİŞ -->
     <section class="hero">
+      <div class="hero__glow hero__glow--a" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--b" aria-hidden="true"></div>
       <div class="container hero__inner">
         <div class="hero__text">
           <p class="eyebrow">Evde yalnız yaşayan büyüklerimiz için</p>
@@ -50,20 +52,30 @@
           </div>
         </div>
         <div class="hero__visual" aria-hidden="true">
+          <div class="device" data-device data-stage="0">
+            <div class="device__ring"></div>
+            <div class="device__core"><img src="assets/logo-mark.png" alt="" /></div>
+            <span class="device__label" data-device-label>Sessiz nöbet</span>
+          </div>
           <div class="phone">
-            <div class="notif notif--ask">
-              <strong>“İyi misiniz? İyiyseniz butona basın.”</strong>
-              <span>Evde sesli soru · 14:32</span>
+            <div class="phone__bar"><span>14:32</span><span>Sessiz Nöbet</span></div>
+            <div class="notif notif--idle" data-only="0">
+              <strong>Her şey yolunda 💚</strong>
+              <span>Annen evde. Sessiz nöbet devam ediyor.</span>
             </div>
-            <div class="notif notif--alert">
+            <div class="notif notif--ask" data-at="1">
+              <strong>“İyi misiniz? İyiyseniz butona basın.”</strong>
+              <span>Evde sesli soru</span>
+            </div>
+            <div class="notif notif--alert" data-at="2">
               <strong>Annen için bir uyarı var</strong>
               <span>Cevap gelmedi. Yakınlara sırayla haber veriliyor.</span>
             </div>
-            <div class="notif notif--ok">
+            <div class="notif notif--ok" data-at="3">
               <strong>Ayşe ilgileniyor</strong>
               <span>Diğer yakınlara bilgi verildi.</span>
             </div>
-            <div class="notif notif--calm">
+            <div class="notif notif--calm" data-at="4">
               <strong>“Yardım yolda, kızınız Ayşe geliyor” 🧡</strong>
               <span>Evde annene sesli olarak duyuruldu.</span>
             </div>
@@ -84,11 +96,11 @@
       </div>
       <div class="container figures">
         <div class="figure">
-          <span class="figure__big">1,84 milyon</span>
+          <span class="figure__big" data-count="1.84" data-dec="2" data-suffix=" milyon">1,84 milyon</span>
           <span class="figure__label">yaşlı evinde tek başına yaşıyor; %73,5'i kadın</span>
         </div>
         <div class="figure">
-          <span class="figure__big">%71</span>
+          <span class="figure__big" data-count="71" data-prefix="%">%71</span>
           <span class="figure__label">artış: 2014'te 1,07 milyon olan bu sayı 2025'te 1,84 milyona çıktı</span>
         </div>
         <div class="figure">
@@ -96,7 +108,7 @@
           <span class="figure__label">65 yaş üstü kişi her yıl en az bir kez düşüyor (70 yaş üstünde daha da fazla)</span>
         </div>
         <div class="figure">
-          <span class="figure__big">%29,6</span>
+          <span class="figure__big" data-count="29.6" data-dec="1" data-prefix="%">%29,6</span>
           <span class="figure__label">65–74 yaş grubunda e-Devlet kullanımı, tüm yaş grupları içinde en düşük oran</span>
         </div>
       </div>
@@ -157,7 +169,7 @@
         <h2>Önce sorar, sonra haber verir</h2>
         <p class="lead">Evdeki ışık hangi aşamada olduğunu renkle gösterir. Büyüğünüz iyiyse her aşamada butona basıp alarmı kendisi iptal edebilir.</p>
       </div>
-      <div class="container steps steps--4">
+      <div class="container steps steps--4" data-line>
         <div class="step">
           <span class="step__no step__no--green">1</span>
           <h3>Sessiz nöbet</h3>
@@ -196,6 +208,7 @@
           <div class="ring ring--3"><span class="ring__tag">3. yakın</span></div>
           <div class="ring ring--2"><span class="ring__tag">2. yakın</span></div>
           <div class="ring ring--1"><span class="ring__tag">1. yakın</span></div>
+          <div class="ring__wave"></div><div class="ring__wave ring__wave--2"></div>
           <div class="ring__core">🏠</div>
         </div>
         <ol class="ring-steps">

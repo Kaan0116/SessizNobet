@@ -14,7 +14,8 @@ window.SITE_CONFIG = {
   // Boş bırakılırsa "Tanıtım videosu yakında" yazısı görünür.
   videoUrl: "",
 
-  // Bekleme listesi formunun gönderileceği adres (örn. Formspree).
+  // Bekleme listesi: Formspree form adresi, örneğin
+  // "https://formspree.io/f/abcdwxyz"
   // Boş bırakılırsa form deneme modunda çalışır, veri hiçbir yere gitmez.
   waitlistEndpoint: "",
 

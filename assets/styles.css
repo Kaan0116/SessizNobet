@@ -244,3 +244,4 @@ a { color: inherit; }
 .hero h1 { color: var(--text); }
 .hero__sub { font-size: 1.35rem; font-weight: 700; color: var(--sage); margin: -.2em 0 1em; }
 .notif--ok { background: #EEF0E6; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }

@@ -19,9 +19,21 @@ aileye / yakınlarına otomatik olarak haber verir.
    modem kapansa bile haber verme sistemi çalışmaya devam eder.
 3. **Yaşlıya kontrol verir.** Düşüş sonrası yaşlı kişi iyiyse alarmı kendisi kapatabilir.
    Gereksiz panik yaşanmaz, yaşlının onuru ve bağımsızlığı korunur.
-4. **Yaşlıyı yalnız bırakmaz, rahatlatır.** Yardım yola çıktığında sistem yaşlıya
-   "Ayşe yolda, birazdan yanında olacak" gibi bildirimler verir. Düşen kişi yardımın
-   geldiğini bilir; korku ve yalnızlık hissi azalır.
+4. **Özgün iletişim halkası.** Önce listedeki aile üyeleri aynı anda aranır; biri açtığı
+   anda diğerlerinin araması kesilir. Belirli bir süre içinde aileye ulaşılamazsa komşulara,
+   hâlâ cevap yoksa 112 Acil Çağrı Merkezi'ne ulaşılır. Yardım bulunmadan zincir durmaz.
+5. **Yaşlıyı yalnız bırakmaz, rahatlatır.** Gelecek kişi onay verdiği anda sistem evde
+   "Oğlunuz Mehmet geliyor" gibi bir duyuru yapar. Düşen kişi yardımın yolda olduğunu
+   bilir; korku ve yalnızlık hissi azalır.
+
+## 2a. Neden bu iş? (Rakamlar)
+
+- Türkiye'de 65 yaş ve üzeri yaklaşık 9,6 milyon kişi var; bunların **1.836.496'sı evde
+  tek başına yaşıyor** (yaklaşık her 5 yaşlıdan 1'i). (TÜİK, İstatistiklerle Yaşlılar 2025)
+- Bu sayı 2014'te 1.073.367 idi: 11 yılda yaklaşık **%71 artış**.
+- Yalnız yaşayan yaşlıların **%14,3'ünün aynı ilde yaşayan çocuğu yok**.
+- 65 yaş üstü kişilerin **%28–35'i her yıl en az bir kez düşüyor**.
+  (Dünya Sağlık Örgütü, Global Report on Falls Prevention in Older Age)
 
 ## 3. Hedef kitle
 
@@ -54,7 +66,7 @@ klinik-hastane estetiği, yaşlıyı zayıf veya acınası gösteren görseller.
 
 - Sade, küçük boyutta da okunabilen (uygulama ikonu, cihaz üzerindeki etiket)
 - Sıcak ve güven veren renkler (sitede kullanılan palet aşağıda)
-- Olası semboller: ev, koruyan el / kanat, sönmeyen ışık / mum / fener, kalp, nöbet tutan figür
+- Olası semboller: ev, koruyan el / kanat, iç içe halkalar, sönmeyen ışık / mum / fener, kalp, nöbet tutan figür
 - Hem renkli hem tek renk (siyah-beyaz) versiyonu olmalı
 
 ## 7. Sitede kullanılan renk paleti (öneri)

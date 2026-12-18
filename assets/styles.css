@@ -225,3 +225,17 @@ a { color: inherit; }
   .ring-layout { grid-template-columns: 1fr; }
   .rings { max-width: 300px; }
 }
+
+/* PDF revizyonu: 4 adım, durum renkleri */
+.steps--4 { grid-template-columns: repeat(4, 1fr); }
+.step__no--green { background: var(--sage); }
+.step__no--yellow { background: #E0A458; }
+.step__no--blue { background: #5E86A8; }
+.notif--ask { background: #FFF6DB; border-color: #E0A458; }
+.note {
+  margin-top: 2rem; background: var(--sand); border-radius: var(--radius);
+  padding: 1rem 1.4rem; color: var(--muted);
+}
+.note strong { color: var(--text); }
+@media (max-width: 1000px) { .steps--4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .steps--4 { grid-template-columns: 1fr; } }

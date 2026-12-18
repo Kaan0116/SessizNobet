@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sessiz Nöbet | Evde yalnız yaşayan yaşlılar için sessiz koruma</title>
-  <meta name="description" content="Eve entegre, internetsiz çalışan düşme ve acil durum algılama sistemi. Hiçbir şey takmaya gerek yok." />
+  <meta name="description" content="Evde yalnız yaşayan yaşlılar için kamerasız, internetsiz ve takılmayan güvenlik sistemi. Önce sorar, sonra yakınlara haber verir." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -23,7 +23,7 @@
       </a>
       <nav class="nav__links">
         <a href="#neden">Neden?</a>
-        <a href="#halka">İletişim halkası</a>
+        <a href="#halka">Sahiplenme zinciri</a>
         <a href="#fark">Farkımız</a>
         <a href="#yatirimci">Yatırımcılar</a>
         <a href="#liste" class="btn btn--small">Bekleme listesi</a>
@@ -40,9 +40,9 @@
           <p class="eyebrow">Evde yalnız yaşayan büyüklerimiz için</p>
           <h1 data-slogan>Hiçbir şey takmadan, internet olmadan, hep yanında.</h1>
           <p class="lead">
-            <span data-brand>Sessiz Nöbet</span> eve yerleşir ve sessizce nöbet tutar.
-            Bir düşme ya da acil durum olduğunda ailesine hemen haber verir,
-            yardım gelene kadar da onu yalnız bırakmaz.
+            <span data-brand>Sessiz Nöbet</span> eve yerleşir ve kamera kullanmadan, ses kaydetmeden sessizce nöbet tutar.
+            Büyüğünüz alışkanlığının dışında uzun süre hareketsiz kalırsa önce ona sorar;
+            cevap gelmezse yakınlarına haber verir ve yardım gelene kadar onu yalnız bırakmaz.
           </p>
           <div class="hero__actions">
             <a href="#liste" class="btn">Bekleme listesine katıl</a>
@@ -51,16 +51,20 @@
         </div>
         <div class="hero__visual" aria-hidden="true">
           <div class="phone">
+            <div class="notif notif--ask">
+              <strong>“İyi misiniz? İyiyseniz butona basın.”</strong>
+              <span>Evde sesli soru · 14:32</span>
+            </div>
             <div class="notif notif--alert">
               <strong>Annen için bir uyarı var</strong>
-              <span>Salonda düşme algılandı · 14:32</span>
+              <span>Cevap gelmedi. Yakınlara sırayla haber veriliyor.</span>
             </div>
             <div class="notif notif--ok">
-              <strong>Mehmet çağrıyı kabul etti</strong>
-              <span>Diğer aile üyelerinin araması durduruldu.</span>
+              <strong>Ayşe ilgileniyor</strong>
+              <span>Diğer yakınlara bilgi verildi.</span>
             </div>
             <div class="notif notif--calm">
-              <strong>“Oğlunuz Mehmet geliyor” 🧡</strong>
+              <strong>“Yardım yolda, kızınız Ayşe geliyor” 🧡</strong>
               <span>Evde annene sesli olarak duyuruldu.</span>
             </div>
           </div>
@@ -81,25 +85,25 @@
       <div class="container figures">
         <div class="figure">
           <span class="figure__big">1,84 milyon</span>
-          <span class="figure__label">yaşlı evinde tek başına yaşıyor</span>
+          <span class="figure__label">yaşlı evinde tek başına yaşıyor; %73,5'i kadın</span>
         </div>
         <div class="figure">
           <span class="figure__big">%71</span>
           <span class="figure__label">artış: 2014'te 1,07 milyon olan bu sayı 2025'te 1,84 milyona çıktı</span>
         </div>
         <div class="figure">
-          <span class="figure__big">%14</span>
-          <span class="figure__label">yalnız yaşayan yaşlının aynı ilde yaşayan bir çocuğu yok</span>
+          <span class="figure__big">3'te 1</span>
+          <span class="figure__label">65 yaş üstü kişi her yıl en az bir kez düşüyor (70 yaş üstünde daha da fazla)</span>
         </div>
         <div class="figure">
-          <span class="figure__big">3'te 1</span>
-          <span class="figure__label">65 yaş üstü kişi her yıl en az bir kez düşüyor</span>
+          <span class="figure__big">%29,6</span>
+          <span class="figure__label">65–74 yaş grubunda e-Devlet kullanımı, tüm yaş grupları içinde en düşük oran</span>
         </div>
       </div>
       <p class="container source">
-        Kaynaklar: TÜİK, <em>İstatistiklerle Yaşlılar 2025</em> (65 yaş ve üzeri, yaklaşık 9,6 milyon kişi);
-        Dünya Sağlık Örgütü (WHO), <em>Global Report on Falls Prevention in Older Age</em>
-        (65 yaş üstünde yıllık düşme oranı %28–35).
+        Kaynaklar: TÜİK, <em>İstatistiklerle Yaşlılar 2025</em> (65 yaş ve üzeri nüfus 9,58 milyon);
+        TÜİK, <em>Hanehalkı Bilişim Teknolojileri Kullanım Araştırması 2025</em>;
+        Dünya Sağlık Örgütü (WHO), <em>Global Report on Falls Prevention in Older Age</em>.
       </p>
     </section>
 
@@ -107,140 +111,161 @@
     <section class="section section--sand" id="sorun">
       <div class="container narrow center">
         <p class="eyebrow">Sorun</p>
-        <h2>Düşmek değil, düştükten sonra yalnız kalmak korkutuyor</h2>
+        <h2>Düşmek değil, düştükten sonra fark edilmeden kalmak tehlikeli</h2>
         <p class="lead">
-          Evde yalnız yaşayan yaşlılar için en büyük risk, bir düşüşün ardından
-          saatlerce kimseye ulaşamamaktır. Bugünkü çözümlerin çoğu ise bileklik ya da kolye
-          takmayı gerektiriyor ve bu cihazlar en çok ihtiyaç duyulan anda çoğu zaman
-          komodinin üzerinde, şarjda ya da çekmecede duruyor.
+          Asıl tehlike düşmenin kendisi değil, kişinin uzun süre yerde kimse fark etmeden kalmasıdır.
+          Bugünkü çözümlerin her birinin ise tam bu anda işe yaramayabilen bir zayıf yanı var.
         </p>
       </div>
-      <div class="container cards cards--3">
+      <div class="container cards cards--2">
+        <div class="card">
+          <div class="card__icon">🔴</div>
+          <h3>Acil durum butonu</h3>
+          <p>Kişinin bilincinin yerinde olmasını ve butona uzanabilmesini gerektirir.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">📷</div>
+          <h3>Kamera</h3>
+          <p>Evin en mahrem anlarını kayda alır. Banyoda, yatak odasında kimse izlenmek istemez.</p>
+        </div>
         <div class="card">
           <div class="card__icon">⌚</div>
-          <h3>Takılmayan cihaz koruyamaz</h3>
-          <p>Giyilebilir cihazlar unutulur, şarjı biter, rahatsız ettiği için çıkarılır.</p>
+          <h3>Bileklik ve kolye</h3>
+          <p>Takılmayı ve şarj edilmeyi unutur, rahatsız ettiği için çıkarılır.</p>
         </div>
         <div class="card">
           <div class="card__icon">📶</div>
-          <h3>İnternet her zaman yok</h3>
-          <p>Modem kapanır, fatura gecikir, bağlantı kopar. Acil durum bunu beklemez.</p>
-        </div>
-        <div class="card">
-          <div class="card__icon">😟</div>
-          <h3>Belirsizlik korkutur</h3>
-          <p>Düşen kişi yardımın gelip gelmediğini bilemez; bu bekleyiş en zor kısımdır.</p>
+          <h3>İnternete bağlı sistemler</h3>
+          <p>Hanelerin %96'sında internet var, ama modem kapanınca, şifre değişince ya da fatura gecikince bu sistemler sessizce durur.</p>
         </div>
       </div>
+      <p class="container source">
+        Kaynaklar: Fleming &amp; Brayne, <em>BMJ</em> (2008), düştükten sonra yerde uzun süre kalma üzerine;
+        TÜİK, Hanehalkı Bilişim Teknolojileri Kullanım Araştırması 2025.
+      </p>
     </section>
 
-    <!-- 3. NASIL ÇALIŞIR -->
+    <!-- 4. NASIL ÇALIŞIR -->
     <section class="section" id="nasil">
       <div class="container narrow center">
         <p class="eyebrow">Nasıl çalışır</p>
-        <h2>Üç adımda sessiz koruma</h2>
+        <h2>Önce sorar, sonra haber verir</h2>
+        <p class="lead">Evdeki ışık hangi aşamada olduğunu renkle gösterir. Büyüğünüz iyiyse her aşamada butona basıp alarmı kendisi iptal edebilir.</p>
       </div>
-      <div class="container steps">
+      <div class="container steps steps--4">
         <div class="step">
-          <span class="step__no">1</span>
-          <h3>Algılar</h3>
-          <p>Eve yerleştirilen sistem, düşme ya da olağan dışı bir durumu kendiliğinden fark eder. Kimsenin bir düğmeye basmasına gerek kalmaz.</p>
+          <span class="step__no step__no--green">1</span>
+          <h3>Sessiz nöbet</h3>
+          <p>Işık yeşil. Sistem kamera ve mikrofon kullanmadan odadaki varlığı ve hareketi izler, kişinin günlük alışkanlıklarını öğrenir.</p>
         </div>
         <div class="step">
-          <span class="step__no">2</span>
-          <h3>Haber verir</h3>
-          <p>İnternet olmasa bile <strong>iletişim halkası</strong> devreye girer: önce aile, ulaşılamazsa komşular, gerekirse 112.</p>
+          <span class="step__no step__no--yellow">2</span>
+          <h3>Önce sorar</h3>
+          <p>Kişi alışkanlığının dışında uzun süre kıpırdamazsa ışık sarıya döner: “İyi misiniz? İyiyseniz butona basın.”</p>
         </div>
         <div class="step">
           <span class="step__no">3</span>
+          <h3>Haber verir</h3>
+          <p>Cevap gelmezse ışık kırmızıya döner ve yakınlara sırayla haber gider. İnternet gerekmez, mesajlar mobil şebekeden gider.</p>
+        </div>
+        <div class="step">
+          <span class="step__no step__no--blue">4</span>
           <h3>Rahatlatır</h3>
-          <p>Biri gelmeyi onayladığında evde “Oğlunuz Mehmet geliyor” diye duyurur. Yaşlı iyiyse alarmı kendisi de kapatabilir.</p>
+          <p>Bir yakın durumu üstlendiğinde evde “Yardım yolda” duyurulur. Büyüğünüz yardımın geldiğini bilir.</p>
         </div>
       </div>
     </section>
 
-    <!-- İLETİŞİM HALKASI -->
+    <!-- SAHİPLENME ZİNCİRİ -->
     <section class="section section--sand" id="halka">
       <div class="container narrow center">
-        <p class="eyebrow">İletişim halkası</p>
-        <h2>Biri mutlaka cevap verene kadar, halka halka genişler</h2>
+        <p class="eyebrow">Sahiplenme zinciri</p>
+        <h2>Biri “ben ilgileniyorum” diyene kadar durmaz</h2>
         <p class="lead">
-          Tek bir numarayı arayıp beklemek yetmez. Telefon sessizde olabilir, kişi toplantıda olabilir.
-          Bu yüzden sistem, yardım bulunana kadar adım adım daha geniş bir çevreye ulaşır.
+          Tek bir bildirim göndermek yetmez. Telefon sessizde olabilir, kişi toplantıda olabilir.
+          Bu yüzden haber, biri durumu gerçekten üstlenene kadar sırayla ilerler.
         </p>
       </div>
       <div class="container ring-layout">
         <div class="rings" aria-hidden="true">
-          <div class="ring ring--3"><span class="ring__tag">3 · 112 Acil</span></div>
-          <div class="ring ring--2"><span class="ring__tag">2 · Komşular</span></div>
-          <div class="ring ring--1"><span class="ring__tag">1 · Aile</span></div>
+          <div class="ring ring--3"><span class="ring__tag">3. yakın</span></div>
+          <div class="ring ring--2"><span class="ring__tag">2. yakın</span></div>
+          <div class="ring ring--1"><span class="ring__tag">1. yakın</span></div>
           <div class="ring__core">🏠</div>
         </div>
         <ol class="ring-steps">
           <li>
             <span class="ring-steps__no">1</span>
             <div>
-              <h3>Önce aile aranır, hepsi aynı anda</h3>
-              <p>Listede verilen aile üyeleri birlikte aranır. <strong>Biri açtığı anda diğerlerinin araması kesilir</strong>, böylece kimse boşuna paniğe kapılmaz.</p>
+              <h3>Yakınlara sırayla haber gider</h3>
+              <p>Önce listedeki ilk kişiye tek kullanımlık bir kodla mesaj gider. Kısa bir süre içinde cevap gelmezse sıradaki kişiye geçilir.</p>
             </div>
           </li>
           <li>
             <span class="ring-steps__no">2</span>
             <div>
-              <h3>Aileye ulaşılamazsa komşular</h3>
-              <p>Belirli bir süre içinde aileden kimse cevap vermezse, en yakında olan komşulara haber gider.</p>
+              <h3>Kodu yazan durumu sahiplenir</h3>
+              <p>Kodu geri yazan ilk kişi durumu üstlenir ve <strong>zincir orada durur</strong>. Kod yalnızca listedeki numaralardan kabul edilir.</p>
             </div>
           </li>
           <li>
             <span class="ring-steps__no">3</span>
             <div>
-              <h3>Hâlâ cevap yoksa 112</h3>
-              <p>Kimseye ulaşılamazsa süre dolduğunda 112 Acil Çağrı Merkezi'ne ulaşılır. Yaşlı asla cevapsız kalmaz.</p>
+              <h3>Herkes ne olduğunu bilir</h3>
+              <p>Diğer yakınlara “Ayşe ilgileniyor” bilgisi gider. Kimse boşuna paniğe kapılmaz, kimse “başkası bakar” diye beklemez.</p>
             </div>
           </li>
           <li class="ring-steps__final">
             <span class="ring-steps__no">🧡</span>
             <div>
-              <h3>Onay gelince yaşlı rahatlar</h3>
-              <p>Gelecek kişi onay verdiği anda sistem evde <strong>“Oğlunuz Mehmet geliyor”</strong> gibi bir duyuru yapar. Düşen kişi yardımın yolda olduğunu bilir, korkusu azalır.</p>
+              <h3>Evde: “Yardım yolda”</h3>
+              <p>Sahiplenme olduğu anda evdeki kişiye yardımın yolda olduğu sesli olarak söylenir. Gerekirse 112'yi durumu üstlenen yakın arar; karar her zaman bir insandadır.</p>
             </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 4. FARKIMIZ -->
+    <!-- 5. FARKIMIZ -->
     <section class="section" id="fark">
       <div class="container narrow center">
         <p class="eyebrow">Farkımız</p>
         <h2>Neden <span data-brand>Sessiz Nöbet</span>?</h2>
       </div>
-      <div class="container cards cards--2">
-        <div class="card card--feature card--wide">
-          <div class="card__icon">⭕</div>
-          <h3>Özgün iletişim halkası</h3>
-          <p>Aile aynı anda aranır, biri açınca diğerleri susar. Ulaşılamazsa komşular, sonra 112. Yardım bulunmadan zincir durmaz.</p>
+      <div class="container cards cards--3">
+        <div class="card card--feature">
+          <div class="card__icon">🙈</div>
+          <h3>Kamera yok, ses kaydı yok</h3>
+          <p>Görüntü ve ses kaydı tutulmaz. Mesajlarda isim ya da sağlık bilgisi yer almaz.</p>
         </div>
         <div class="card card--feature">
           <div class="card__icon">🏠</div>
-          <h3>Eve entegre, takılmaz</h3>
-          <p>Bileklik, kolye, saat yok. Sistem evin bir parçası olur; hatırlanması, şarj edilmesi ya da takılması gerekmez.</p>
+          <h3>Hiçbir şey takılmaz</h3>
+          <p>Bileklik, kolye, saat yok. Sistem evin bir parçası olur; hatırlanması ya da şarj edilmesi gerekmez.</p>
+        </div>
+        <div class="card card--feature">
+          <div class="card__icon">🙋</div>
+          <h3>Önce sorar</h3>
+          <p>Kişi iyiyse butona basıp alarmı kendisi iptal eder. Yanlış alarm yakınlara gitmeden durur, bağımsızlığı korunur.</p>
+        </div>
+        <div class="card card--feature">
+          <div class="card__icon">🔗</div>
+          <h3>Sahiplenme zinciri</h3>
+          <p>Haber tek bir bildirimde kalmaz; bir yakın durumu üstlenene kadar sırayla ilerler.</p>
         </div>
         <div class="card card--feature">
           <div class="card__icon">📡</div>
           <h3>İnternetsiz çalışır</h3>
-          <p>Ev internetine bağımlı değildir. Bağlantı kesilse de haber verme sistemi çalışmaya devam eder.</p>
+          <p>Ev internetine bağımlı değildir. Modem kapansa da haber mobil şebeke üzerinden gider.</p>
         </div>
         <div class="card card--feature">
-          <div class="card__icon">🤲</div>
-          <h3>Kontrol yaşlıda</h3>
-          <p>Düşüş sonrası iyiyse alarmı kendisi kapatabilir. Gereksiz panik olmaz, bağımsızlığı korunur.</p>
+          <div class="card__icon">🧠</div>
+          <h3>Kişiye göre öğrenir</h3>
+          <p>Uzun banyo yapan biriyle kısa yapan biri için alarm süresi farklıdır. Sistem kişinin kendi alışkanlığını öğrenir.</p>
         </div>
-        <div class="card card--feature">
-          <div class="card__icon">💬</div>
-          <h3>Yalnız bırakmaz</h3>
-          <p>Gelecek kişi onay verince “Oğlunuz Mehmet geliyor” diye duyurur; bekleyiş kısalır, korku azalır.</p>
-        </div>
+      </div>
+      <div class="container narrow center note">
+        <strong>Sessiz arıza da kalmaz:</strong> Cihazın fişi çekilir ya da bağlantısı kesilirse yakınlara “cihaza ulaşılamıyor” uyarısı gider.
       </div>
     </section>
 
@@ -269,18 +294,18 @@
           <p>
             Nüfus yaşlanıyor ve giderek daha fazla yaşlı evinde tek başına yaşıyor.
             <span data-brand>Sessiz Nöbet</span>, giyilebilir cihazlara bağımlı olmayan ve
-            internetsiz çalışan yaklaşımıyla bu alandaki en temel kullanım sorununu çözmeyi hedefliyor.
+            kamerasız, internetsiz ve önce soran yaklaşımıyla bu alandaki en temel kullanım sorunlarını çözmeyi hedefliyor.
           </p>
           <ul class="checklist">
-            <li><strong>Aşama:</strong> MVP (çalışan ilk sürüm) aşamasında</li>
+            <li><strong>Aşama:</strong> Çalışan demo geliştiriliyor; küçük ölçekli ev pilotu planlanıyor</li>
             <li><strong>Alan:</strong> Sağlık teknolojisi, yaşlı bakımı, akıllı ev</li>
-            <li><strong>Model:</strong> Cihaz ve aile bildirim hizmeti</li>
+            <li><strong>Model:</strong> Eve yerleşen cihaz ve aile bildirim hizmeti</li>
           </ul>
           <a class="btn btn--light" data-email href="mailto:iletisim@ornek.com">Bizimle iletişime geçin</a>
         </div>
         <div class="stats">
           <div class="stat"><span class="stat__big">0</span><span>takılması gereken cihaz</span></div>
-          <div class="stat"><span class="stat__big">7/24</span><span>sessiz nöbet</span></div>
+          <div class="stat"><span class="stat__big">0</span><span>kamera ve ses kaydı</span></div>
           <div class="stat"><span class="stat__big">İnternetsiz</span><span>haber verme</span></div>
         </div>
       </div>
